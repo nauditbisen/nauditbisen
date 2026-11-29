@@ -10,7 +10,7 @@ Currently working at Bootcoding Pvt. Ltd., contributing to production applicatio
 
 - **Languages:** Python, TypeScript, JavaScript, Java
 - **Backend:** FastAPI, NestJS, REST APIs
-- **Databases:** PostgreSQL, MySQL, MongoDB, Redis
+- **Databases & ORM:** PostgreSQL, MySQL, MongoDB, Redis, SQLAlchemy, TypeORM
 - **Cloud:** AWS S3, SQS, SES
 - **AI/GenAI:** Azure OpenAI, LangChain, RAG, AI Agents
 - **Tools:** Git, GitHub, Postman, Docker, PM2
