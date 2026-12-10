@@ -17,7 +17,7 @@ Currently working at Bootcoding Pvt. Ltd., contributing to production applicatio
 
 ## Areas of Interest
 
-- Python Backend Development
+- Backend Development
 - REST API Development
 - Database Management
 - Backend Architecture
