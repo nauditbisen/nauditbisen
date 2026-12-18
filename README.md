@@ -9,7 +9,7 @@ Currently working at Bootcoding Pvt. Ltd., contributing to production applicatio
 ## Technical Skills
 
 - **Languages:** Python, TypeScript, JavaScript, Java
-- **Backend:** FastAPI, NestJS, REST APIs
+- **Backend:** FastAPI, NestJS,SpringBoot REST APIs
 - **Databases & ORM:** PostgreSQL, MySQL, MongoDB, Redis, SQLAlchemy, TypeORM
 - **Cloud:** AWS S3, SQS, SES
 - **AI/GenAI:** Azure OpenAI, LangChain, RAG, AI Agents
