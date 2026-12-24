@@ -1,6 +1,6 @@
 # Hi, I'm Naudit Bisen 👋
 
-### Software Engineer | Backend Development | API Development | AI Integration
+### Software Engineer | Backend Development | API Development | AI Integration 
 
 Software Engineer with nearly 2 years of experience, including internships, in backend development, building RESTful APIs, developing scalable backend services, and integrating AI-powered solutions.
 
