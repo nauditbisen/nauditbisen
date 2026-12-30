@@ -4,7 +4,7 @@
 
 Software Engineer with nearly 2 years of experience, including internships, in backend development, building RESTful APIs, developing scalable backend services, and integrating AI-powered solutions.
 
-Currently working at **Bootcoding Pvt. Ltd.**, contributing to production applications involving backend development, database integration, cloud services, and AI-driven systems.
+Currently working at **Bootcoding Pvt. Ltd.**, contributing to production applications involving backend development, database integration, cloud services, and AI-driven systems. 
 
 ## Technical Skills
 
