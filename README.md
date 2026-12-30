@@ -23,21 +23,17 @@ I'm a software engineer with nearly 2 years of experience, including internships
 | AI & GenAI | Azure OpenAI, LangChain, RAG, AI agents, LLM integration |
 | Developer tools | Git, GitHub, Postman, Docker, PM2 |
 
-## Areas of Interest
-
-- Backend development and architecture
-- REST API development
-- Database design and optimization
-- Scalable backend systems
-- AI integration and LLM applications
-
 ## Currently Exploring
 
-- Advanced Python development
-- FastAPI and NestJS architecture
-- System design
-- Scalable backend systems
-- Generative AI and agentic AI
+- **Backend architecture:** modular NestJS and FastAPI services, system design and scalable APIs.
+- **Data engineering fundamentals:** database design, query optimization and caching strategies.
+- **AI engineering:** LLM integration, retrieval-augmented generation and agentic workflows.
+- **Programming foundations:** advanced Python and Java problem-solving.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/naudit-bisen/)
+- [Explore my GitHub repositories](https://github.com/nauditbisen?tab=repositories)
 
 ---
 
