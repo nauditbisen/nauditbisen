@@ -4,6 +4,13 @@
 
 I'm a software engineer with nearly 2 years of experience, including internships, building backend services and integrating AI-powered solutions. At **Bootcoding Pvt. Ltd.**, I contribute to production applications across backend development, database integration, cloud services and AI-driven systems.
 
+## Selected Engineering Experience
+
+- **Backend APIs:** Built and maintained NestJS services for application workflows, analytics and reporting.
+- **Asynchronous processing:** Worked on email delivery pipelines using AWS SQS and SES, including background workers and scheduled processing.
+- **Data integration:** Worked with PostgreSQL, TypeORM and Redis for data persistence, caching and analytics.
+- **Production reliability:** Investigated production issues, resolved duplicate notification and data-consistency problems, and supported deployments using PM2.
+
 ## Technical Skills
 
 | Area | Technologies |
